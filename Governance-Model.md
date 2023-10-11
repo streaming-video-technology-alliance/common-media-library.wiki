@@ -24,16 +24,15 @@ These contributors provide patches against the project and make suggestions for 
 
 These contributors are reserved for SVTA members. All SVTA projects, including the Common Media Library, operate under the BDFL model. As such, the project is managed by the SVTA working group, in the case of the Common Media Library this is the Players and Playback group, under which the project was begun or to which the project has been assigned by the SVTA Board of Directors or Technical Committee. Based on a Project Contributor’s contributions, a Project Manager can elevate them to a Project Committer status at which time they become part of the group responsible for all aspects of the open-source project. To provide adequate legal coverage, it is necessary for all committers to be a representative of an SVTA member company. It is important to note that roles are not transferable between SVTA open-source projects. Being elevated to a Project Committer status on one SVTA project does not give the individual the same standing on other projects.  
 
-Project Managers. These people are identified by the current working group chairs (identified in the CONTRIBUTORS.md file in the root of the project repo) and are responsible for:
+## Project Managers. 
+These people are identified by the current working group chairs (identified in the CONTRIBUTORS.md file in the root of the project repo) and are responsible for:
 
-
-
-* Facilitating the creation of the open-source software project and/or the infrastructure it needs to operate
-* Coordinating and running their assigned project including creation of appropriate development branches and sub-projects
-* Supervising and leading the project to build the software as defined within the approved scoping document (see Scoping Document section below)
-* Coordinating the evaluation of the project, proposing modifications to the scoping document (through the normal SVTA working group processes), and recommending closure of the project if/when that is appropriate
-* Creating release candidates of the project in line with the project scope
-* Reporting status to the managing working group on a monthly basis. 
+- Facilitating the creation of the open-source software project and/or the infrastructure it needs to operate
+- Coordinating and running their assigned project including creation of appropriate development branches and sub-projects
+- Supervising and leading the project to build the software as defined within the approved scoping document (see Scoping Document section below)
+- Coordinating the evaluation of the project, proposing modifications to the scoping document (through the normal SVTA working group processes), and recommending closure of the project if/when that is appropriate
+- Creating release candidates of the project in line with the project scope
+- Reporting status to the managing working group on a monthly basis. 
 
 This role is only available to people of SVTA member companies.
 
@@ -62,11 +61,9 @@ Any proposed changes to the scope, which can be submitted by any contributor to 
 
 Because SVTA open-source projects are governed by the BDFL model, consensus is handled in two ways:
 
-
-
-* Project Contributors. As part of the Project Managers responsibilities, Project Contributors will be requested, on occasion, to provide their input to the future of the project. Based on this input, the Project Manager will present this consensus to the working group.
-* Working Group. Any material changes to the project will be made by the working group as part of the normal working group processes. If this results in modifications to the Scoping Document, the document will need to be approved through the normal SVTA ratification process as defined in the SVTA By-Laws.
-* SVTA. When a Scoping Document is amended in such a way that represents a material change to the originally approved document, SVTA Principal Members will have a right to comment and vote on the proposed changes as per the SVTA Ratification Process outline in the SVTA By-Laws.
+- Project Contributors. As part of the Project Managers responsibilities, Project Contributors will be requested, on occasion, to provide their input to the future of the project. Based on this input, the Project Manager will present this consensus to the working group.
+- Working Group. Any material changes to the project will be made by the working group as part of the normal working group processes. If this results in modifications to the Scoping Document, the document will need to be approved through the normal SVTA ratification process as defined in the SVTA By-Laws.
+- SVTA. When a Scoping Document is amended in such a way that represents a material change to the originally approved document, SVTA Principal Members will have a right to comment and vote on the proposed changes as per the SVTA Ratification Process outline in the SVTA By-Laws.
 
 
 ## Voting
@@ -75,13 +72,11 @@ For the first type of consensus, the Project Managers may employ a standard voti
 
 Votes are clearly indicated by a subject line starting with [VOTE]. Discussion and proposal should have happened prior to the vote. Voting is carried out by replying to the vote mail. See voting procedure below. Votes are expressed using one of the following symbols:
 
-
-
-* +1 - "Yes," "Agree," or "the action should be performed." In general, this vote also indicates a willingness on the behalf of the voter to assist with "making it happen".
-* +0 - This vote indicates a willingness for the action under consideration to go ahead. The voter, however, will not be able to help.
-* -0 - This vote indicates that the voter does not, in general, agree with the proposed action but is not concerned enough to prevent the action going ahead.
-* -1 - This is a negative vote. On issues where consensus is required, this vote counts as a veto. All vetoes must contain an explanation of why the veto is appropriate. Vetoes with no explanation are void. Wherever possible a -1 vote to include an alternative course of action.
-* abstain - People can abstain from voting. They can either remain silent or express their reason.
+- +1 - "Yes," "Agree," or "the action should be performed." In general, this vote also indicates a willingness on the behalf of the voter to assist with "making it happen".
+- +0 - This vote indicates a willingness for the action under consideration to go ahead. The voter, however, will not be able to help.
+- -0 - This vote indicates that the voter does not, in general, agree with the proposed action but is not concerned enough to prevent the action going ahead.
+- -1 - This is a negative vote. On issues where consensus is required, this vote counts as a veto. All vetoes must contain an explanation of why the veto is appropriate. Vetoes with no explanation are void. Wherever possible a -1 vote to include an alternative course of action.
+- abstain - People can abstain from voting. They can either remain silent or express their reason.
 
 For the second type of consensus, voting is handled within the working group by SVTA members. 
 
@@ -102,82 +97,16 @@ Be careful about holidays when calling a vote. This is hard when we do not know 
 
 There may be various activities carried out within an SVTA open-source project which require approval. 
 
-
-<table>
-  <tr>
-   <td><strong>Action</strong>
-   </td>
-   <td><strong>Description</strong>
-   </td>
-   <td><strong>Approval</strong>
-   </td>
-  </tr>
-  <tr>
-   <td>Code change
-   </td>
-   <td>A change made to a codebase of the project by a committer. This includes source code, documentation, website content, etc.
-   </td>
-   <td>Project Manager and/or Working Group
-   </td>
-  </tr>
-  <tr>
-   <td>Release plan
-   </td>
-   <td>Defines the timetable and actions for a release.
-   </td>
-   <td>Project Manager and/or Working Group
-   </td>
-  </tr>
-  <tr>
-   <td>Product release
-   </td>
-   <td>When a release of one of the project's products is ready, a vote is required to propose the release as an official release of the project. Once approved by the Project Manager, a release must be approved by the Working Group before being formally released.
-   </td>
-   <td>Project Manager (based on contributor consensus)
-   </td>
-  </tr>
-  <tr>
-   <td>Adoption of new codebase
-   </td>
-   <td>When the codebase for an existing, released product is to be replaced with an alternative codebase. If such a vote fails to gain approval, the existing code base will continue. This also covers the creation of new sub-projects within the project.
-   </td>
-   <td>Project Manager (based on contributor consensus)
-   </td>
-  </tr>
-  <tr>
-   <td>New committer
-   </td>
-   <td>When a new committer is proposed for the project.
-   </td>
-   <td>Project Manager
-   </td>
-  </tr>
-  <tr>
-   <td>New project manager
-   </td>
-   <td>When a new member is proposed as a project coordinator. New project managers are approved by the governing Working Group.
-   </td>
-   <td>Working Group co-chairs
-   </td>
-  </tr>
-  <tr>
-   <td>Committer removal
-   </td>
-   <td>When removal of commit privileges is sought.
-   </td>
-   <td>Project Manager
-   </td>
-  </tr>
-  <tr>
-   <td>Project Manager removal
-   </td>
-   <td>When removal of a Project Manager is sought. Removal must be approved by the governing Working Group.
-   </td>
-   <td>Working Group co-chairs and/or SVTA staff
-   </td>
-  </tr>
-</table>
-
+| Action | Description | Approval |
+| --- | --- | --- |
+| Code change | A change made to a codebase of the project by a committer. This includes source code, documentation, website content, etc. | Project Manager and/or Working Group |
+| Release plan | Defines the timetable and actions for a release. | Project Manager and/or Working Group |
+| Product release | When a release of one of the project's products is ready, a vote is required to propose the release as an official release of the project. Once approved by the Project Manager, a release must be approved by the Working Group before being formally released. | Project Manager (based on contributor consensus) |
+| Adoption of new codebase | When the codebase for an existing, released product is to be replaced with an alternative codebase. If such a vote fails to gain approval, the existing code base will continue. This also covers the creation of new sub-projects within the project. | Project Manager (based on contributor consensus) |
+| New committer | When a new committer is proposed for the project. | Project Manager |
+| New project manager | When a new member is proposed as a project coordinator. New project managers are approved by the governing Working Group. | Working Group co-chairs |
+| Committer removal | When removal of commit privileges is sought. | Project Manager |
+| Project Manager removal | When removal of a Project Manager is sought. Removal must be approved by the governing Working Group. | Working Group co-chairs and/or SVTA staff |
 
 
 ## Voting Procedure
@@ -200,58 +129,15 @@ In the event that a Project Manager is not acting on the best behalf of the proj
 
 All SVTA open-source projects will have the following management roles and responsible parties:
 
-
-<table>
-  <tr>
-   <td><strong>Management function</strong>
-   </td>
-   <td><strong>Responsible party</strong>
-   </td>
-  </tr>
-  <tr>
-   <td>Maintain code within repo
-   </td>
-   <td>Manager
-   </td>
-  </tr>
-  <tr>
-   <td>Maintain repo within the SVTA organization
-   </td>
-   <td>SVTA staff
-   </td>
-  </tr>
-  <tr>
-   <td>Removing contributors
-   </td>
-   <td>Manager
-   </td>
-  </tr>
-  <tr>
-   <td>Removing or adding managers
-   </td>
-   <td>Working Group chairs
-   </td>
-  </tr>
-  <tr>
-   <td>Approving commitments from contributors
-   </td>
-   <td>Manager
-   </td>
-  </tr>
-  <tr>
-   <td>Addressing contributor requests
-   </td>
-   <td>Manager and, when not possible, SVTA staff
-   </td>
-  </tr>
-  <tr>
-   <td>Modifying scope of open-source software within the repo
-   </td>
-   <td>Working Group (ratification of a revised scoping document may or may not be necessary)
-   </td>
-  </tr>
-</table>
-
+| Management function | Responsible party |
+| --- | --- |
+| Maintain code within repo | Manager |
+| Maintain repo within the SVTA organization | SVTA staff |
+| Removing contributors | Manager |
+| Removing or adding managers | Working Group chairs |
+| Approving commitments from contributors | Manager |
+| Addressing contributor requests | Manager and, when not possible, SVTA staff |
+| Modifying scope of open-source software within the repo | Working Group (ratification of a revised scoping document may or may not be necessary) |
 
 
 # Expectations
