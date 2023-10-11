@@ -145,5 +145,5 @@ All SVTA open-source projects will have the following management roles and respo
 All SVTA open-source projects have the following expectations of anyone involved:
 
 1. Any contributions will be the original work of the contributor. If a contributor wishes to provide input that is from another project (perhaps another open-source library), it will need to be cleared by the Manager first. All requests for this should be sent to [labs@svta.org](mailto:labs@svta.org) (this mailbox will be accessible by all SVTA staff).
-2. All comments and interaction within the project are made under the provisions of the CODE_OF_CONDUCT.md file.
+2. All comments and interaction within the project are made under the provisions of the [CODE_OF_CONDUCT.md](../blob/main/CODE_OF_CONDUCT.md) file.
 3. All contributors must agree to the DCO
